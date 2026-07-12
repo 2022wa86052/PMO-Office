@@ -1,0 +1,6 @@
+Project Plan
+Requirement Analysis
+Design
+Development
+Testing
+Deployment
